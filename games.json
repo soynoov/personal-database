@@ -1,5 +1,101 @@
 [
   {
+    "titulo": "Moon Sweepers",
+    "creado_en": "2026-12-22T10:13:05.601Z",
+    "estado": "Jugando",
+    "launcher": "Steam",
+    "plataforma": "PC",
+    "horas": 15.3,
+    "fecha_inicio": null,
+    "fecha_fin": null,
+    "logros": {
+      "actual": null,
+      "total": 52
+    },
+    "lanzamiento": 2026,
+    "steam_appid": 5335510,
+    "generos": [
+      "Casual",
+      "Indie",
+      "Simuladores"
+    ],
+    "desarrolladoras": [
+      "DragDrop Games"
+    ],
+    "editoras": [
+      "DragDrop Games"
+    ],
+    "cover_source": "Steam appdetails API",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+    "fuentes_datos": [
+      "https://store.steampowered.com/app/5335510/"
+    ]
+  },
+  {
+    "titulo": "MADiSON",
+    "creado_en": "2026-12-22T10:13:05.601Z",
+    "estado": "Terminado",
+    "launcher": "Steam",
+    "plataforma": "PC",
+    "horas": 4.3,
+    "fecha_inicio": null,
+    "fecha_fin": null,
+    "logros": {
+      "actual": null,
+      "total": 32
+    },
+    "lanzamiento": 2022,
+    "steam_appid": 1670870,
+    "generos": [
+      "Terror",
+      "Aventura",
+      "Indie"
+    ],
+    "desarrolladoras": [
+      "BLOODIOUS GAMES"
+    ],
+    "editoras": [
+      "BLOODIOUS GAMES"
+    ],
+    "cover_source": "Steam appdetails API",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670870/15792fe34139dd41a26a3cc4832e21dc6ec0d04f/header.jpg?t=1793030910",
+    "fuentes_datos": [
+      "https://store.steampowered.com/app/1670870/"
+    ]
+  },
+  {
+    "titulo": "Moonlighter 2: The Endless Vault",
+    "creado_en": "2026-12-22T10:13:05.601Z",
+    "estado": "Wishlist",
+    "launcher": "Steam",
+    "plataforma": "PC",
+    "horas": null,
+    "fecha_inicio": null,
+    "fecha_fin": null,
+    "logros": {
+      "actual": null,
+      "total": 56
+    },
+    "lanzamiento": 2026,
+    "steam_appid": 2350790,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Rol"
+    ],
+    "desarrolladoras": [
+      "Digital Sun"
+    ],
+    "editoras": [
+      "11 bit studios"
+    ],
+    "cover_source": "Steam appdetails API",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/header.jpg?t=1796732597",
+    "fuentes_datos": [
+      "https://store.steampowered.com/app/2350790/"
+    ]
+  },
+  {
     "titulo": "Dice Hoarder",
     "creado_en": "2026-11-19T22:02:00Z",
     "estado": "Terminado",
@@ -19,6 +115,30 @@
     "precio_pagado": 0,
     "cover_source": "Steam appdetails API",
     "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3687090/af03fa8cadd860459554ac85a2e47c47190c9f90/header.jpg?t=1794973412"
+  },
+  {
+    "titulo": "Subnautica 2",
+    "creado_en": "2026-10-23T19:16:04Z",
+    "estado": "Jugando",
+    "launcher": "Steam",
+    "plataforma": "PC",
+    "horas": 16,
+    "fecha_inicio": null,
+    "fecha_fin": null,
+    "logros": { "actual": null, "total": null },
+    "nota": null,
+    "lanzamiento": 2026,
+    "cover_source": "Steam appdetails API",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
+    "steam_appid": 1962700,
+    "generos": ["Acción", "Aventura"],
+    "precio_pagado": null,
+    "precio_actual": null,
+    "precio_salida": null,
+    "tags": [],
+    "desarrolladoras": ["Unknown Worlds Entertainment"],
+    "editoras": ["Unknown Worlds Entertainment"],
+    "fuentes_datos": ["https://store.steampowered.com/app/1962700/"]
   },
   {
     "titulo": "ReStory: Chill Electronics Repairs",
